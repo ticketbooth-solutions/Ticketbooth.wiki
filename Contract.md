@@ -23,6 +23,14 @@ Creates a new ticketing contract
 | seatsBytes | *System.Byte[]*<br>The serialized array of seats |
 | venueName | *System.String*<br>The venue that hosts the contract |
 
+## Properties
+
+### Tickets
+
+Stores ticket data for the contract
+
+## Methods
+
 ### BeginSale(ticketsBytes, showName, organiser, time, endOfSale)
 
 Starts a ticket sale, when no sale is running
@@ -84,11 +92,6 @@ Reserves a ticket for the callers address
 
 Whether the seat was successfully reserved
 
-
-## Seat
-
-Identifies a specific seat by number and/or letter
-
 ### SetNoReleaseBlocks(noReleaseBlocks)
 
 Sets the block limit for issuing refunds on purchased tickets
@@ -105,6 +108,10 @@ Sets the fee to refund a ticket to the contract
 | ---- | ----------- |
 | releaseFee | *System.UInt64*<br>The refund fee |
 
+
+## Seat
+
+Identifies a specific seat by number and/or letter
 
 ## Show
 
@@ -142,10 +149,6 @@ Price of the ticket in CRS sats
 ### Seat
 
 The seat the ticket is for
-
-### Tickets
-
-Stores ticket data for the contract
 
 
 ## Venue
