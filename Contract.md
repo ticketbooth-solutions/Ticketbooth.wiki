@@ -3,11 +3,15 @@
 <table>
 <tbody>
 <tr>
+<td><a href="#norefundblocks">NoRefundBlocks</a></td>
 <td><a href="#seat">Seat</a></td>
-<td><a href="#show">Show</a></td>
 </tr>
 <tr>
+<td><a href="#show">Show</a></td>
 <td><a href="#ticket">Ticket</a></td>
+</tr>
+<tr>
+<td><a href="#ticketreleasefee">TicketReleaseFee</a></td>
 <td><a href="#venue">Venue</a></td>
 </tr>
 </tbody>
@@ -109,6 +113,15 @@ Sets the fee to refund a ticket to the contract
 | releaseFee | *System.UInt64*<br>The refund fee |
 
 
+## NoRefundBlocks
+
+Represents the number of blocks before the end of the contract, where refunds are not allowed
+
+### Count
+
+The number of no refund blocks
+
+
 ## Seat
 
 Identifies a specific seat by number and/or letter
@@ -149,6 +162,15 @@ Price of the ticket in CRS sats
 ### Seat
 
 The seat the ticket is for
+
+
+## TicketReleaseFee
+
+Represents the fee that is charged if a ticket is released from an address
+
+### Amount
+
+The release fee, in sats
 
 
 ## Venue
