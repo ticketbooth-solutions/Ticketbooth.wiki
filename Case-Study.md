@@ -48,10 +48,10 @@ By creating a smart contract for ticket sales, which anyone can interact with, c
 
 ### Combatting brokers
 
-Brokers offer little to no benefit to the organiser or the venue and they offer no benefit to the customer. Ticket brokerages encourage middlemen to enter the market, with the sole purpose to profit. Event promoters use brokerage platforms to sell more tickets and limit their financial risk, though when there is more competition promoters can choose whether or not to take on this risk. Therefore to combat brokers, the contract need to do two things:
+Brokers offer little to no benefit to the organiser or the venue and they offer no benefit to the customer. Ticket brokerages encourage middlemen to enter the market, with the sole purpose to profit. Event promoters use brokerage platforms to sell more tickets and limit their financial risk, though when there is more competition promoters can choose whether or not to take on this risk. Therefore to combat brokers, the contract needs to do two things:
 
-It should not allow resale of tickets for profit - instead it should have a refund policy and/or controlled p2p sale
-Tickets need to be assigned to an individual
+* It should not allow resale of tickets for profit - instead it should have a refund policy and/or controlled p2p sale.
+* Tickets could be tied to identity, by including a customer name in the ticket sale.
 
 ### Transparency
 
@@ -65,7 +65,7 @@ A malicious party might decide to buy up tickets to limit the overall availabili
 
 ### Third party selling outside the contract
 
-A third party could potentially buy tickets and attempt to sell them outside the contract. This party would hold ownership of the ticket, but give the secret that allows them to enter a venue to their customer. To prevent this, personal-identifying information needs to be included in the transaction to buy the ticket, which can be verified on entry.
+A third party could potentially buy tickets and attempt to sell them outside the contract. This party would hold ownership of the ticket, but give the secret that allows them to enter a venue to their customer. To prevent this, personal-identifying information could be included in the transaction to buy the ticket, which can be verified on entry.
 
 The options for this that have been considered are to use a person's name or phone number. Each has its own advantages and disadvantages which comes with it.
 
@@ -73,6 +73,8 @@ The options for this that have been considered are to use a person's name or pho
 |--------------|----------------------|-----------------------|
 | Name         | Easily verified      | Customer requires ID  |
 | Phone number | Unique to individual | Difficult to verify   |
+
+Using a name and requiring ID on the door is something that some venues currently do. Therefore it is a srategy that works already, and there would not be any issues with encouraging the adoption of ID checks at venues which have this policy in place.
 
 ## References
 
