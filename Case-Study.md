@@ -12,7 +12,7 @@ Artists do not usually get a choice in choosing the ticket seller as this is don
 
 A study by the US Government Accountability Office <sub>(3)</sub>, concluded that primary and secondary ticket sales companies charge fees on average 27% and 31% of the base ticket sales price when it comes to ticketing for concerts and sports events. It is important to note that this is the fees of the platform and additional fees might be charged by brokers.
 
-All of this means that ticket pricing is not very transparent or fair. Ticketing platforms and marketplaces primary goal, of profiting from the customer, leads them to actively prevent competition in the market. It would seem that the market needs some way to become more transparent, competitve and simpler, which is where smart contracts can help.
+All of this means that ticket pricing is not very transparent or fair. Ticketing platforms and marketplaces primary goal, of profiting from the customer, leads them to actively prevent competition in the market. It would seem that the market needs some way to become more transparent, competitive and simpler, which is where smart contracts can help.
 
 ## Ticketing platforms
 
@@ -30,7 +30,7 @@ They have different plans, offering worldwide shipping, integration with marketi
 
 ### StubHub
 
-StubHub is an international ticket brokerage which allows individuals to list tickets. Their fees are variable, with a buyer and sellers fee that is different depending on the event, time and location. StubHub buyers and sellers fee seems to average around 10-15% each.
+StubHub is an international ticket brokerage which allows individuals to list tickets. Their fees are variable, with a buyer and sellers fee that is different depending on the event, time and location. StubHub buyers and sellers fee seem to average around 10-15% each.
 
 Brokers can list tickets on StubHub without a price cap. Therefore, for brokers to make a profit, the customer ends up paying the base price of the ticket, along with the buyer and seller fee and whatever additional fee the broker decides to add.
 
@@ -48,7 +48,7 @@ By creating a smart contract for ticket sales, which anyone can interact with, c
 
 ### Combatting brokers
 
-Brokers offer little to no benefit to the organiser or the venue and they offer no benefit to the customer. Ticket brokerages encourage middlemen to enter the market, with the sole purpose to profit. Event promoters use brokerage platforms to sell more tickets and limit their financial risk, though when there is more competition promoters can choose whether or not to take on this risk. Therefore to combat brokers, the contract needs to do two things:
+Brokers offer little to no benefit to the organiser or the venue and they offer no benefit to the customer. Ticket brokerages encourage middlemen to enter the market, with the sole purpose to profit. Event promoters use brokerage platforms to sell more tickets and limit their financial risk, though when there is more competition promoters can choose whether or not to take on this risk. Therefore, to combat brokers, the contract needs to do two things:
 
 * It should not allow resale of tickets for profit - instead it should have a refund policy and/or controlled p2p sale.
 * Tickets could be tied to identity, by including a customer name in the ticket sale.
@@ -74,7 +74,9 @@ The options for this that have been considered are to use a person's name or pho
 | Name         | Easily verified      | Customer requires ID  |
 | Phone number | Unique to individual | Difficult to verify   |
 
-Using a name and requiring ID on the door is something that some venues currently do. Therefore it is a srategy that works already, and there would not be any issues with encouraging the adoption of ID checks at venues which have this policy in place.
+Using a name and requiring ID on the door is something that some venues currently do. It is a strategy that works already, and there would not be any issues with encouraging the adoption of ID checks at venues which have this policy in place.
+
+The add this into the contract, a field would be added to Ticket to represent the customer name, which would be set when a seat is reserved. On the contract, a method could be called which returns the customer name, if called by a whitelisted address.
 
 ## References
 
